@@ -1,0 +1,68 @@
+arest-radius: 3.0
+check-interval-seconds: 0.1
+messages:
+  no-permission: "&cУ вас нет прав для этого."
+  player-only: "&cЭта команда только для игроков."
+  player-not-found: "&cИгрок не найден."
+  cannot-arrest-self: "&cВы не можете арестовать себя."
+  already-arresting: "&cВы уже кого-то арестовали. Сначала освободите его."
+  target-already-arrested: "&cЭтот игрок уже арестован."
+  too-far: "&cИгрок слишком далеко! Подойдите ближе (не более {radius} блоков)."
+  arrested-officer: "&aВы арестовали игрока {target}."
+  arrested-target: "&cВы были арестованы полицейским {officer}. Вы не можете отходить от него дальше {radius} блоков."
+  released-officer: "&aВы освободили игрока {target}."
+  released-target: "&aВы были освобождены полицейским {officer}."
+  not-arrested-by-you: "&cВы не арестовывали этого игрока, или он не арестован."
+  too-far-teleport: "&cВы не можете отходить от полицейского дальше {radius} блоков!"
+  arrested-cannot-place: "&cВы арестованы и не можете ставить блоки."
+  arrested-cannot-break: "&cВы арестованы и не можете ломать блоки."
+  arrested-cannot-attack: "&cВы арестованы и не можете атаковать."
+  arrested-cannot-drop: "&cВы арестованы и не можете выбрасывать предметы."
+  arrested-cannot-teleport: "&cВы арестованы и не можете телепортироваться."
+  arrested-officer-quit: "&aВаш арест снят, так как полицейский вышел из игры."
+  cannot-arrest-bypass: "&cВы не можете арестовать этого игрока."
+sounds:
+  enabled: true
+  on-arrest: BLOCK_CHAIN_PLACE
+  on-release: BLOCK_CHAIN_BREAK
+particles:
+  enabled: true
+  type: FLAME
+  amount: 10
+restrictions:
+  can-break: false
+  can-place: false
+  can-interact: false
+  can-attack: false
+  can-drop: false
+  can-pickup: false
+  can-teleport: false
+logging:
+  enabled: true
+handcuffs:
+  enabled: true
+  material: IRON_INGOT
+  name: "&6Наручники"
+  lore:
+    - "&7ПКМ по игроку - арестовать"
+    - "&7ПКМ по арестованному - остановить/возобновить следование"
+key:
+  enabled: true
+  material: TRIPWIRE_HOOK
+  name: "&bКлюч от наручников"
+  lore:
+    - "&7ПКМ по арестованному - освободить"
+titles:
+  enabled: true
+  fade-in: 10
+  stay: 60
+  fade-out: 10
+  arrest-title: "&4&lВы Арестованы"
+  arrest-subtitle: ""
+  release-title: "&a&lВы Освобождены"
+  release-subtitle: ""
+blindness:
+  enabled: true
+  duration-seconds: 3
+nms-features:
+  enabled: true

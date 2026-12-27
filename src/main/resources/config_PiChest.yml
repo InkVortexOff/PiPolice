@@ -1,0 +1,41 @@
+chest-lock:
+  enabled: true
+
+lock-item:
+  material: FIREWORK_STAR
+  name: "&6Замок/Ключ"
+  lore:
+    - "&7ПКМ по медному сундуку, чтобы запереть"
+    - "&7Этим же предметом можно открыть"
+
+chest-lockpick:
+  material: OXIDIZED_LIGHTNING_ROD
+  name: "&7Отмычка для сундуков"
+  lore:
+    - "&fПКМ по запертому сундуку"
+    - "&fШанс взлома: 5%"
+  chance: 5
+  consume-on-success: true
+  consume-on-fail: true
+
+recipes:
+  lock-item:
+    enabled: true
+    shape:
+      - " I "
+      - "INI"
+      - " I "
+    ingredients:
+      I: IRON_INGOT
+      N: NETHER_STAR
+  chest-lockpick:
+    enabled: true
+    shape:
+      - "O  "
+      - " B "
+      - "IKI"
+    ingredients:
+      O: OMINOUS_TRIAL_KEY
+      B: BREEZE_ROD
+      I: IRON_INGOT
+      K: TRIPWIRE_HOOK

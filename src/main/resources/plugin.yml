@@ -1,0 +1,58 @@
+name: PiPolice
+version: 2.0.0
+main: pi6.f1xal.pipolice.PiPolicePlugin
+api-version: '26.2'
+author: f1xal
+description: Полиция: аресты, наручники и замки на сундуки
+depend:
+  - PiLib
+
+commands:
+  arest:
+    description: Арестовать игрока
+    usage: /arest <nick>
+  unarest:
+    description: Снять арест с игрока
+    usage: /unarest [nick]
+  pipolice:
+    description: Выдать предметы полиции
+    usage: /pipolice <get|reload>
+
+permissions:
+  pipolice.arest:
+    description: Разрешение на арест
+    default: op
+  pipolice.unarest:
+    description: Разрешение на снятие своего ареста
+    default: op
+  pipolice.unarest.others:
+    description: Разрешение на снятие чужого ареста
+    default: op
+  pipolice.arest.ignore-distance:
+    description: Арест без проверки расстояния
+    default: op
+  pipolice.getitems:
+    description: Получить наручники и ключ
+    default: op
+  pipolice.reload:
+    description: Перезагрузить конфигурацию
+    default: op
+  pipolice.lock:
+    description: Позволяет запирать сундуки
+    default: true
+  pipolice.lock.break:
+    description: Позволяет снимать/взламывать чужие замки
+    default: op
+  pipolice.bypass:
+    description: Игрок с этим правом не может быть арестован
+    default: false
+
+  pipolice.radar:
+    description: Использование полицейского радара
+    default: op
+  pipolice.baton:
+    description: Использование дубинки
+    default: op
+  pipolice.gas:
+    description: Использование слезоточивого газа
+    default: op
